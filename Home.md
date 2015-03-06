@@ -12,7 +12,7 @@ mdファイルがブラウザからうまく更新できなかったので。
 | address     | 住所        | String         |              |
 | tel         | 電話番号    | String         |              |
 | url         | URL         | String         |              |
-| recommender | 紹介者      | String         |              |
+| recommender | 推薦者      | String         |              |
 | date        | 日時        | Date           |              |
 | introduce   | 紹介文      | String         |              |
 | comments    | コメント    | Array<Comment> |              |
@@ -50,8 +50,8 @@ mdファイルがブラウザからうまく更新できなかったので。
   "recommender": "入野　潔",
   "date": "2015-01-01 13:13:13",
   "introduce": "2014年に百周年を迎えました。赤レンガ駅舎が復原。",
-  "comments": [{"commentator": "森田　秀明", "date":　"2015-02-02 02:02:02", "comment": "東京駅開業100周年記念Suica当りました"},
-               {"commentator": "山下　順平", "date":　"2015-02-02 02:02:02", "comment":　"..."}],
-  "photos": [{"uploader": "田中　瑞規", "date":　"2013-03-03 13:13:13", "title": "０地点", "photoid": "12345"}]
+  "comments": [{"commentator": "森田　秀明", "date": "2015-02-02 02:02:02", "comment": "東京駅開業100周年記念Suica当りました"},
+               {"commentator": "山下　順平", "date": "2015-02-02 02:02:02", "comment":　"..."}],
+  "photos": [{"uploader": "田中　瑞規", "date": "2013-03-03 13:13:13", "title": "０地点", "photoid": "12345"}]
 }
 ```
